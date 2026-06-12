@@ -1,33 +1,12 @@
-const opciones = [1, 2, 3, 0]; // simulación de elecciones del usuario
-let i = 0;
-let opcion;
+
+let numero;
+let intentos = 0;
 
 do {
-  opcion = opciones[i];
-  console.log("\n=== MENÚ CALCULADORA ===");
-  console.log("1. Sumar");
-  console.log("2. Restar");
-  console.log("3. Multiplicar");
-  console.log("0. Salir");
-  console.log(`Eliges: ${opcion}`);
+  // Generar número aleatorio entre 1 y 100
+  numero = Math.floor(Math.random() * 100) + 1;
+  intentos++;
+  console.log(`Intento ${intentos}: número generado = ${numero}`);
+} while (numero >= 10);
 
-  switch (opcion) {
-    case 1:
-      console.log(" Vamos a sumar dos números.");
-      break;
-    case 2:
-      console.log(" Vamos a restar dos números.");
-      break;
-    case 3:
-      console.log(" Vamos a multiplicar dos números.");
-      break;
-    case 0:
-      console.log(" Saliendo de la calculadora...");
-      break;
-    default:
-      console.log("Opción inválida");
-  }
-  i++;
-} while (opcion !== 0);
-
-console.log("\n Sesión terminada");
+console.log(`Se obtuvo un número menor a 10 (${numero}) después de ${intentos} intentos.`);

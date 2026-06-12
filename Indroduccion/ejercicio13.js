@@ -15,10 +15,10 @@ while (i < contraseñas.length && !encontrada) {
 }
 
 if (encontrada) {
-  console.log(`🔑 Contraseña válida encontrada: "${encontrada}"`);
+  console.log(` Contraseña válida encontrada: "${encontrada}"`);
   console.log(`Se descartaron ${descartadas} contraseñas antes de llegar a ella.`);
 } else {
-  console.log("⚠️ No se encontró ninguna contraseña suficientemente fuerte.");
+  console.log(" No se encontró ninguna contraseña suficientemente fuerte.");
 }
 
 
